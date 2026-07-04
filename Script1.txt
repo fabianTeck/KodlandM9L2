@@ -1,2 +1,1 @@
-print("Estoy programando");
-print("¿Como estas?");
+print("Hola Mundo!");
